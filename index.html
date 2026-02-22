@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Perla Esmeralda Cerpa Rodríguez</title>
+  <link rel="preload" href="style.css" as="style"/>
+  <link rel="preload" href="normalize.css" as="style"/>
+  <link rel="stylesheet" href="normalize.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <header id="inicio">
+    <nav>
+      <div class="nav-logo">Perla<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag">✨ Bienvenida a mi portafolio</p>
+      <h1>Perla Esmeralda<br/><span>Cerpa Rodríguez</span></h1>
+      <p class="hero-sub">Ingeniería Informática · Desarrollo Web · Machine Learning</p>
+      <p class="hero-loc"><i class="fas fa-map-marker-alt"></i> Guadalajara, Jalisco</p>
+      <div class="hero-btns">
+        <a href="#proyectos" class="btn-primary">Ver Proyectos</a>
+        <a href="#contacto" class="btn-outline">Contáctame</a>
+      </div>
+    </div>
+    <div class="hero-deco">
+      <div class="circle c1"></div>
+      <div class="circle c2"></div>
+      <div class="circle c3"></div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="section sobre">
+    <div class="container">
+      <div class="section-tag">Sobre mí</div>
+      <h2 class="section-title">¿Quién soy?</h2>
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <p>Soy estudiante de <strong>Ingeniería Informática</strong> en la Universidad de Guadalajara (7° semestre), apasionada por el desarrollo de soluciones digitales creativas e innovadoras.</p>
+          <p>Enfocada en desarrollo web, programación orientada a objetos y análisis de datos. Me considero analítica, creativa y con gran capacidad para aprender y adaptarme a nuevos retos tecnológicos.</p>
+          <div class="sobre-datos">
+            <div class="dato">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Universidad de Guadalajara</span>
+            </div>
+            <div class="dato">
+              <i class="fas fa-envelope"></i>
+              <span>perla.cerpa@alumnos.udg.mx</span>
+            </div>
+            <div class="dato">
+              <i class="fas fa-phone"></i>
+              <span>3329192239</span>
+            </div>
+            <div class="dato">
+              <i class="fab fa-github"></i>
+              <span>0-Perla-0</span>
+            </div>
+          </div>
+        </div>
+        <div class="sobre-img">
+          <div class="img-frame">
+            <img src="Perla.jpg" alt="Perla Esmeralda" style="width:100%; height:100%; object-fit:cover;"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="section habilidades">
+    <div class="container">
+      <div class="section-tag">Skills</div>
+      <h2 class="section-title">Mis Habilidades</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Desarrollo Web</h3>
+          <p>HTML, CSS, JavaScript y frameworks modernos para crear experiencias web atractivas.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-brain"></i></div>
+          <h3>Machine Learning</h3>
+          <p>Análisis de datos y modelos de aprendizaje automático con Python.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-robot"></i></div>
+          <h3>Robótica</h3>
+          <p>Programación de sistemas embebidos con Arduino y C++.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h3>Bases de Datos</h3>
+          <p>MySQL, SQLite y PostgreSQL para gestión y consulta de datos.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-gamepad"></i></div>
+          <h3>Videojuegos</h3>
+          <p>Diseño y programación de videojuegos 2D con Unity y C#.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Redes y Seguridad</h3>
+          <p>Fundamentos de redes informáticas y seguridad de sistemas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="section proyectos">
+    <div class="container">
+      <div class="section-tag">Portfolio</div>
+      <h2 class="section-title">Mis Proyectos</h2>
+      <div class="proyectos-grid">
+
+        <div class="proyecto-card">
+          <div class="proyecto-img p1">
+            <img src="Captura de pantalla 2026-02-22 090239.png" alt="CV en Línea" style="width:100%; height:100%; object-fit:cover;"/>
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-tag">HTML · CSS</span>
+            <h3>CV en Línea</h3>
+            <p>Currículum vitae desarrollado completamente en HTML y CSS. Muestra mi perfil profesional, educación, habilidades y proyectos de forma elegante.</p>
+            <a href="https://0-perla-0.github.io/Perla.github.io/" target="_blank" class="proyecto-link">
+              Ver proyecto <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="proyecto-card">
+          <div class="proyecto-img p2">
+            <img src="poemas.png" alt="Poemas del Alma" style="width:100%; height:100%; object-fit:cover;"/>
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-tag">HTML · CSS · JS</span>
+            <h3>Poemas del Alma</h3>
+            <p>Página web con una colección de poemas propios, diseño oscuro y artístico con galería de arte clásico, audio y animaciones.</p>
+            <a href="https://0-perla-0.github.io/Perla.gio/" target="_blank" class="proyecto-link">
+              Ver proyecto <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="proyecto-card">
+          <div class="proyecto-img p3">
+            <img src="rutas.jpg" alt="Optimización de Rutas" style="width:100%; height:100%; object-fit:cover;"/>
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-tag">HTML · CSS · JS · Python</span>
+            <h3>Optimización de Rutas</h3>
+            <p>Aplicación web que analiza y optimiza rutas mediante Google Maps y lectura de códigos QR con almacenamiento en JSON.</p>
+            <span class="proyecto-link disabled">En repositorio privado</span>
+          </div>
+        </div>
+
+        <div class="proyecto-card">
+          <div class="proyecto-img p4">
+            <video autoplay muted loop style="width:100%; height:100%; object-fit:cover;">
+              <source src="carrito.mp4" type="video/mp4"/>
+            </video>
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-tag">Arduino · C++</span>
+            <h3>Carro Robot Autónomo</h3>
+            <p>Vehículo robótico capaz de detectar y esquivar obstáculos utilizando sensores ultrasónicos programado en C++.</p>
+            <span class="proyecto-link disabled">Proyecto físico</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section contacto">
+    <div class="container">
+      <div class="section-tag">Contacto</div>
+      <h2 class="section-title">Hablemos</h2>
+      <p class="contacto-sub">¿Tienes un proyecto en mente o quieres colaborar? Escríbeme 💌</p>
+      <div class="contacto-grid">
+        <div class="contacto-info">
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <p>perla.cerpa@alumnos.udg.mx</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <strong>Teléfono</strong>
+              <p>3329192239</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Ubicación</strong>
+              <p>Guadalajara, Jalisco</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <strong>GitHub</strong>
+              <p>github.com/0-Perla-0</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contacto-form" action="https://formspree.io/f/xykdnvvb" method="POST">
+          <p class="form-titulo">CONTÁCTAME LLENANDO TODOS LOS CAMPOS</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required/>
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="email" placeholder="Tu email" required/>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Tu mensaje..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">
+            ENVIAR <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">Perla<span>.</span></div>
+      <p>© 2025 Perla Esmeralda Cerpa Rodríguez · Todos los derechos reservados</p>
+      <div class="footer-social">
+        <a href="https://github.com/0-Perla-0" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:perla.cerpa@alumnos.udg.mx"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
